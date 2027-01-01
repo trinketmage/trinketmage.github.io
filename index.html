@@ -17,42 +17,58 @@
 		<meta name="twitter:card" content="summary_large_image">
 		<script type="application/ld+json">{
 			"@context": "https://schema.org",
-			"@type": "Person",
-			"name": "Rémi Tran",
-			"givenName": "Rémi",
-			"familyName": "Tran",
-			"alternateName": ["Remi Tran", "trinketmage", "Kim Kim"],
-			"jobTitle": ["Creative Coder", "Senior Software Engineer", "Developer"],
-			"description": "Creative coder and developer designing and building meaningful digital experiences for businesses, organisations, and individuals worldwide.",
-			"disambiguatingDescription": "Creative coder, graphic coder, and developer; also a geographer and cartographer.",
-			"image": "https://remitran.almageste.dev/remitran.jpg",
+			"@type": "ProfilePage",
 			"url": "https://remitran.almageste.dev/",
-			"nationality": {
-				"@type": "Country",
-				"name": "France"
-			},
-			"brand": {
-				"@type": "Brand",
-				"name": "TrinketMage",
+			"mainEntity": {
+				"@type": "Person",
+				"name": "Rémi Tran",
+				"givenName": "Rémi",
+				"familyName": "Tran",
+				"alternateName": ["Remi Tran", "trinketmage", "Kim Kim"],
+				"jobTitle": ["Creative Coder", "Senior Software Engineer", "Developer"],
+				"description": "Creative coder and developer designing and building meaningful digital experiences for businesses, organisations, and individuals worldwide.",
+				"disambiguatingDescription": "Creative coder, graphic coder, and developer; also a geographer and cartographer.",
+				"image": "https://remitran.almageste.dev/remitran.jpg",
 				"url": "https://remitran.almageste.dev/",
-				"image": "https://remitran.almageste.dev/remitran.jpg"
-			},
-			"sameAs": [
-				"https://github.com/trinketmage",
-				"https://codepen.io/trinketmage",
-				"https://www.linkedin.com/in/nephelococcygia",
-				"https://stackoverflow.com/users/3382951/nephelococcygia",
-				"https://x.com/remuemeninge",
-				"https://www.shadertoy.com/user/trinketMage"
-			]
+				"nationality": {
+					"@type": "Country",
+					"name": "France"
+				},
+				"brand": {
+					"@type": "Brand",
+					"name": "TrinketMage",
+					"url": "https://remitran.almageste.dev/",
+					"image": "https://remitran.almageste.dev/remitran.jpg"
+				},
+				"sameAs": [
+					"https://github.com/trinketmage",
+					"https://codepen.io/trinketmage",
+					"https://www.linkedin.com/in/nephelococcygia",
+					"https://stackoverflow.com/users/3382951/nephelococcygia",
+					"https://x.com/remuemeninge",
+					"https://www.shadertoy.com/user/trinketMage"
+				]
+			}
 		}</script>
-		<script type="module" crossorigin src="/assets/index-C4P7abl6.js"></script>
-		<link rel="stylesheet" crossorigin href="/assets/index-BMfy_87Y.css">
+		<script type="module" crossorigin src="/assets/index-BjOm1CAq.js"></script>
+		<link rel="stylesheet" crossorigin href="/assets/index-V4EMgh7E.css">
 	</head>
-	<body>
+	<body class="mobile">
+		<script>
+			// Touch-only devices (phones, tablets) get the text version: the game needs a keyboard,
+			// and its assets and renderer are too heavy for most of them. ?play forces the game,
+			// ?page the text. Decided here, before anything is drawn, so neither flashes before the
+			// other; main.js loads the one chosen. Without scripts, the text.
+			(function () {
+				var params = new URLSearchParams(location.search);
+				var touchOnly = matchMedia('(hover: none) and (pointer: coarse)').matches;
+				if (!params.has('page') && (!touchOnly || params.has('play'))) document.body.className = 'game';
+			})();
+		</script>
 		<div id="graphics"></div>
 		<h1>Rémi Tran</h1>
 		<div class="content">
+		  <a href="?page">text version</a>
 		  <a href="https://github.com/trinketmage/" target="_BLANK">github</a>
 		  <a href="https://stackoverflow.com/users/3382951/nephelococcygia" target="_BLANK">stackoverflow</a>
 		  <a href="https://www.shadertoy.com/user/trinketMage" target="_BLANK">shadertoy</a>
@@ -63,5 +79,224 @@
 		  <!-- Hidden for now; the licence requires it once the site is public -->
 		  <!-- <a href="https://blendswap.com/blend/18519" target="_BLANK" rel="noopener">cat by Jonas Dichelle, CC BY 3.0</a> -->
 		</div>
+		<main class="m-page">
+        <header class="m-hero">
+            <div class="m-hero__orrery"><canvas aria-hidden="true"></canvas></div>
+            <h1 class="m-hero__name">Rémi Tran <span>Creative coder</span></h1>
+            <p class="m-hero__motto" lang="la">Terras metior, mundos fingo</p>
+            <p class="m-hero__title">I build websites, 3D experiences and data tools.</p>
+            <p class="m-hero__intro">Software engineer at Deepki in Paris, and freelance creative coder. A geographer by training, coding since 2010.</p>
+            <p class="m-hero__note">On a computer, this site is a game you walk through. Here is the short version.</p>
+        </header>
+
+        <section class="m-section">
+            <h2 class="m-section__title">Journal</h2>
+            <ol class="m-career">
+        <li class="m-stop">
+            <p class="m-stop__dates">OCT 2025 — PRESENT</p>
+            <h3 class="m-stop__role">Software Engineer</h3>
+            <p class="m-stop__company">Deepki · Paris</p>
+            <p class="m-stop__text">Building the sustainability platform for real estate: whole-life carbon, capex planning and climate resilience. Now bringing AI into how the team builds it: an AI-driven development lifecycle and agentic orchestration.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">APR 2024 — PRESENT</p>
+            <h3 class="m-stop__role">Coder</h3>
+            <p class="m-stop__company">Freelance</p>
+            <p class="m-stop__text">Ready to code the impossible for your innovative projects.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">JUN 2022 — FEB 2024</p>
+            <h3 class="m-stop__role">Developer</h3>
+            <p class="m-stop__company">L&#39;Atelier · Paris</p>
+            <p class="m-stop__text">Built and maintained real-estate and NFT sites, and interviewed developer candidates.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">NOV 2020 — MAY 2023</p>
+            <h3 class="m-stop__role">Coder</h3>
+            <p class="m-stop__company">Freelance</p>
+            <p class="m-stop__text">Interactive websites, mobile apps and visual animations for clients and agencies.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">NOV 2018 — NOV 2020</p>
+            <h3 class="m-stop__role">Developer</h3>
+            <p class="m-stop__company">Immersive Garden · Paris</p>
+            <p class="m-stop__text">Immersive WebGL experiences, interactive campaigns and prototypes, built with the creative teams.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">MAR 2018 — OCT 2018</p>
+            <h3 class="m-stop__role">Information Technology Consultant</h3>
+            <p class="m-stop__company">L&#39;Atelier.co · Paris</p>
+            <p class="m-stop__text">Data-aggregation apps for real estate and banking, CI/CD pipelines, security, and training the teams.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">2017 — 2017</p>
+            <h3 class="m-stop__role">CTO</h3>
+            <p class="m-stop__company">Fiit.io · Hong Kong</p>
+            <p class="m-stop__text">Tech vision and roadmap for a sports mobile app in React Native; hired and led its team.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">MAY 2014 — AUG 2017</p>
+            <h3 class="m-stop__role">Developer</h3>
+            <p class="m-stop__company">big boss studio · Nice · Paris</p>
+            <p class="m-stop__text">Custom websites, banking sites among them, with the juniors trained along the way. &quot;No bullshit, just code.&quot;</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">2012 — 2014</p>
+            <h3 class="m-stop__role">Developer</h3>
+            <p class="m-stop__company">EasyMediaSystems · Sophia Antipolis</p>
+            <p class="m-stop__text">Embedded software for interactive touch kiosks, tuned for performance, reliability and power use.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">APR 2012 — SEP 2012</p>
+            <h3 class="m-stop__role">GIS Intern</h3>
+            <p class="m-stop__company">Communauté d&#39;agglomération de Sophia Antipolis · Sophia Antipolis</p>
+            <p class="m-stop__text">Set up and secured a PostgreSQL / PostGIS geographic database, and built the GIS&#39;s housing module.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">FEB 2011 — MAY 2011</p>
+            <h3 class="m-stop__role">Territorial Development Intern</h3>
+            <p class="m-stop__company">Agence Sensini · Marseille</p>
+            <p class="m-stop__text">A territorial diagnosis, presented to elected officials and local actors to get its projects moving.</p>
+        </li>
+        <li class="m-stop">
+            <p class="m-stop__dates">MAY 2010 — JUL 2010</p>
+            <h3 class="m-stop__role">Intern</h3>
+            <p class="m-stop__company">Laboratoire de Recherche ESPACE · Nice</p>
+            <p class="m-stop__text">Land-use study of the Var plain&#39;s farmland, and a field data-entry method on Windows Phone with ArcGIS.</p>
+        </li></ol>
+        </section>
+
+        <section class="m-section">
+            <h2 class="m-section__title">Engineering</h2>
+            
+        <div class="m-group">
+            <h3 class="m-group__name">Web &amp; Hybrid Apps</h3>
+            <ul>
+                <li class="m-skill m-skill--main">
+                    <span class="m-skill__icon" data-skill="web" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Websites &amp; Frontend</h4>
+                        <p class="m-skill__text">Modern responsive web apps, animation and accessible UI, shipped and kept fast.</p>
+                        <p class="m-skill__stack">TypeScript · React · Vue · HTML/CSS</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="pwa" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Hybrid Apps &amp; PWAs</h4>
+                        <p class="m-skill__text">Cross-platform mobile and web delivery: offline caching, installable apps, native bridges.</p>
+                        <p class="m-skill__stack">Service Workers · Capacitor · Web APIs</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="m-group">
+            <h3 class="m-group__name">Spatial &amp; 3D</h3>
+            <ul>
+                <li class="m-skill m-skill--main">
+                    <span class="m-skill__icon" data-skill="shader" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">WebGL / GLSL Shaders</h4>
+                        <p class="m-skill__text">Custom shaders, procedural geometry and 60 FPS rendering in the browser.</p>
+                        <p class="m-skill__stack">Three.js · WebGL2 · WebGPU · GLSL</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="gis" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">GIS &amp; Vector Tiles</h4>
+                        <p class="m-skill__text">Coordinate projections, DEM elevation models and cartography that reads at every zoom.</p>
+                        <p class="m-skill__stack">MapLibre · Mapbox · GeoJSON</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="twin" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">3D Digital Twins</h4>
+                        <p class="m-skill__text">Streaming LiDAR, city massings and BIM/IFC assets into browser sandboxes.</p>
+                        <p class="m-skill__stack">CesiumJS · 3D Tiles · glTF · IFC</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="m-group">
+            <h3 class="m-group__name">Data Analysis</h3>
+            <ul>
+                <li class="m-skill m-skill--main">
+                    <span class="m-skill__icon" data-skill="sql" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Spatial SQL &amp; ETL</h4>
+                        <p class="m-skill__text">High-speed spatial joins and the pipelines that feed them.</p>
+                        <p class="m-skill__stack">PostGIS · DuckDB · Python · SQL</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="predict" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Predictive Modeling</h4>
+                        <p class="m-skill__text">Time-series forecasting and statistical models, honest about their error bars.</p>
+                        <p class="m-skill__stack">Pandas · Scikit-learn · Statsmodels</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="telemetry" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Anomaly &amp; Telemetry Dashboards</h4>
+                        <p class="m-skill__text">Outlier detection, and visualizations an executive can scan in five seconds.</p>
+                        <p class="m-skill__stack">D3.js · Observable · WebSockets</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="m-group">
+            <h3 class="m-group__name">AI &amp; AIDLC</h3>
+            <ul>
+                <li class="m-skill m-skill--main">
+                    <span class="m-skill__icon" data-skill="prompt" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Prompt &amp; Spec Architecture</h4>
+                        <p class="m-skill__text">Spec-to-code prompting, context engineering, JSON schemas and retrieval (RAG).</p>
+                        <p class="m-skill__stack">JSON Schema · RAG · Context engineering</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="agents" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Agentic Orchestration</h4>
+                        <p class="m-skill__text">Multi-agent workflows for code review, linting, testing and CI/CD.</p>
+                        <p class="m-skill__stack">MCP · Tool calling · CI/CD</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--minor">
+                    <span class="m-skill__icon" data-skill="evals" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">Synthetic Data &amp; Evals</h4>
+                        <p class="m-skill__text">Evaluation benchmarks and synthetic datasets for niche domains.</p>
+                        <p class="m-skill__stack">Eval harnesses · Synthetic data · Benchmarks</p>
+                    </div>
+                </li>
+                <li class="m-skill m-skill--capstone">
+                    <span class="m-skill__icon" data-skill="aidlc" aria-hidden="true"></span>
+                    <div>
+                        <h4 class="m-skill__title">AIDLC Pipeline</h4>
+                        <p class="m-skill__text">The AI-Driven Development Lifecycle end to end: deterministic guardrails and automated QA from spec to release.</p>
+                        <p class="m-skill__stack">Guardrails · Automated QA · Spec → release</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+        <section class="m-section m-reach">
+            <h2 class="m-section__title">Reach me</h2>
+            <ul class="m-links"><li><a href="https://github.com/trinketmage/" target="_blank" rel="noopener">github</a></li><li><a href="https://stackoverflow.com/users/3382951/nephelococcygia" target="_blank" rel="noopener">stackoverflow</a></li><li><a href="https://www.shadertoy.com/user/trinketMage" target="_blank" rel="noopener">shadertoy</a></li><li><a href="https://codepen.io/trinketmage" target="_blank" rel="noopener">codepen</a></li><li><a href="https://www.linkedin.com/in/nephelococcygia/" target="_blank" rel="noopener">linkedin</a></li><li><a href="https://twitter.com/remuemeninge" target="_blank" rel="noopener">x</a></li><li><a href="mailto:tranremi@live.fr">tranremi@live.fr</a></li></ul>
+        </section>
+
+        <footer class="m-footer">
+            <p>The full site is an interactive 3D experience, best on a computer.</p>
+            <button class="m-copy" type="button">Copy the link for later</button>
+            <a class="m-play" href="?play">Try it here anyway</a>
+        </footer>
+    </main>
 	</body>
 </html>
